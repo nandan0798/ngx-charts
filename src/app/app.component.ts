@@ -15,7 +15,8 @@ import {
   generateGraph,
   treemap,
   timelineFilterBarData,
-  fiscalYearReport
+  fiscalYearReport,
+  waterfall
 } from './data';
 import { bubbleDemoData } from './custom-charts/bubble-chart-interactive/data';
 import { BubbleChartInteractiveServerDataModel } from './custom-charts/bubble-chart-interactive/models';
@@ -64,6 +65,7 @@ export class AppComponent implements OnInit {
   realTimeData: boolean = false;
   countries: any[];
   single: any[];
+  waterfall: any[];
   multi: any[];
   fiscalYearReport: any[];
   dateData: any[];
@@ -96,6 +98,7 @@ export class AppComponent implements OnInit {
   showYAxisLabel = true;
   yAxisLabel = 'GDP Per Capita';
   showGridLines = true;
+  showTable = true;
   innerPadding = '10%';
   barPadding = 8;
   groupPadding = 16;
@@ -281,6 +284,7 @@ export class AppComponent implements OnInit {
 
     Object.assign(this, {
       single,
+      waterfall,
       multi,
       countries,
       chartGroups,

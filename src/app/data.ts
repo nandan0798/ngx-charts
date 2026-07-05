@@ -9,6 +9,16 @@ import {
   SankeyData
 } from '@swimlane/ngx-charts/models/chart-data.model';
 
+export const waterfall: SingleSeries = [
+  { name: 'Starting cash', value: 5000 },
+  { name: 'Product sales', value: 8200 },
+  { name: 'Services', value: 3100 },
+  { name: 'Refunds', value: -1800 },
+  { name: 'Payroll', value: -6400 },
+  { name: 'Marketing', value: -2200 },
+  { name: 'Ending cash', value: 0, extra: { total: true } }
+];
+
 export const single: SingleSeries = [
   {
     name: 'Germany',

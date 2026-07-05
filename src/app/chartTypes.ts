@@ -297,6 +297,46 @@ const chartGroups = [
     ]
   },
   {
+    name: 'Waterfall Charts',
+    charts: [
+      {
+        name: 'Waterfall Chart',
+        selector: 'waterfall',
+        inputFormat: 'singleSeries',
+        options: [
+          'animations',
+          'colorScheme',
+          'showXAxis',
+          'showYAxis',
+          'gradient',
+          'barPadding',
+          'showLegend',
+          'legendTitle',
+          'legendPosition',
+          'showXAxisLabel',
+          'xAxisLabel',
+          'showYAxisLabel',
+          'yAxisLabel',
+          'showGridLines',
+          'roundDomains',
+          'tooltipDisabled',
+          'roundEdges',
+          'showTable',
+          'trimXAxisTicks',
+          'trimYAxisTicks',
+          'rotateXAxisTicks',
+          'maxXAxisTickLength',
+          'maxYAxisTickLength',
+          'wrapTicks'
+        ],
+        defaults: {
+          xAxisLabel: 'Cash flow',
+          yAxisLabel: 'Amount'
+        }
+      }
+    ]
+  },
+  {
     name: 'Pie Charts',
     charts: [
       {

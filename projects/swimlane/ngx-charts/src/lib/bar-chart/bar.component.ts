@@ -26,7 +26,7 @@ import { Gradient } from '../common/types/gradient.interface';
       class="bar"
       stroke="none"
       role="img"
-      tabIndex="-1"
+      [attr.tabindex]="tabIndex"
       [class.active]="isActive"
       [class.hidden]="hideBar"
       [attr.d]="path"
@@ -54,6 +54,7 @@ export class BarComponent implements OnChanges {
   @Input() animations: boolean = true;
   @Input() ariaLabel: string;
   @Input() noBarWhenZero: boolean = true;
+  @Input() tabIndex: number = -1;
 
   @Output() select: EventEmitter<DataItem> = new EventEmitter();
   @Output() activate: EventEmitter<DataItem> = new EventEmitter();

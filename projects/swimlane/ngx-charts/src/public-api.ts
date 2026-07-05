@@ -104,6 +104,12 @@ export * from './lib/heat-map/heat-map-cell-series.component';
 export * from './lib/sankey/sankey.module';
 export * from './lib/sankey/sankey.component';
 
+export * from './lib/waterfall-chart/waterfall-chart.module';
+export * from './lib/waterfall-chart/waterfall-chart.component';
+export * from './lib/waterfall-chart/waterfall-series.component';
+export * from './lib/waterfall-chart/types/waterfall-bar.model';
+export * from './lib/waterfall-chart/types/waterfall-chart.enum';
+
 export * from './lib/line-chart/line-chart.module';
 export * from './lib/line-chart/line-chart.component';
 export * from './lib/line-chart/line.component';
