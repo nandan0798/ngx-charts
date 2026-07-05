@@ -42,6 +42,44 @@
         (deactivate)="deactivate($event)"
       >
       </ngx-charts-bar-vertical>
+      <ngx-charts-waterfall-chart
+        *ngIf="chartType === 'waterfall-chart'"
+        class="chart-container"
+        [view]="view"
+        [scheme]="colorScheme"
+        [customColors]="customColors"
+        [results]="waterfall"
+        [totals]="waterfallTotals"
+        [animations]="animations"
+        [gradient]="gradient"
+        [xAxis]="showXAxis"
+        [yAxis]="showYAxis"
+        [legend]="showLegend"
+        [legendTitle]="legendTitle"
+        [legendPosition]="legendPosition"
+        [showXAxisLabel]="showXAxisLabel"
+        [showYAxisLabel]="showYAxisLabel"
+        [tooltipDisabled]="tooltipDisabled"
+        [xAxisLabel]="xAxisLabel"
+        [yAxisLabel]="yAxisLabel"
+        [showGridLines]="showGridLines"
+        [barPadding]="barPadding"
+        [roundDomains]="roundDomains"
+        [roundEdges]="roundEdges"
+        [trimXAxisTicks]="trimXAxisTicks"
+        [trimYAxisTicks]="trimYAxisTicks"
+        [rotateXAxisTicks]="rotateXAxisTicks"
+        [maxXAxisTickLength]="maxXAxisTickLength"
+        [maxYAxisTickLength]="maxYAxisTickLength"
+        [wrapTicks]="wrapTicks"
+        [showTable]="true"
+        [showConnectors]="true"
+        description="Waterfall chart showing running-total effects of positive and negative deltas."
+        (select)="select($event)"
+        (activate)="activate($event)"
+        (deactivate)="deactivate($event)"
+      >
+      </ngx-charts-waterfall-chart>
       <ngx-charts-bar-horizontal
         *ngIf="chartType === 'bar-horizontal'"
         class="chart-container"
@@ -1174,6 +1212,7 @@
       </h3>
       <div [hidden]="!dataVisible" style="margin-left: 10px">
         <pre *ngIf="chart.inputFormat === 'singleSeries'">{{ single | json }}</pre>
+        <pre *ngIf="chart.inputFormat === 'waterfall'">{{ waterfall | json }}</pre>
         <pre *ngIf="chart.inputFormat === 'multiSeries' && !linearScale">{{ multi | json }}</pre>
         <pre *ngIf="chart.inputFormat === 'multiSeriesNegative' && !linearScale">{{ fiscalYearReport | json }}</pre>
         <pre *ngIf="chart.inputFormat === 'multiSeries' && linearScale && !range">{{ dateData | json }}</pre>

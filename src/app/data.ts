@@ -886,3 +886,15 @@ export const sankeyData: SankeyData = [
   { source: 'Republic of Equatorial Guinea', target: 'Republic of Costa Rica', value: 30 },
   { source: 'Republic of Equatorial Guinea', target: 'Portugal', value: 5 }
 ];
+
+export const waterfall: SingleSeries = [
+  { name: 'Starting cash', value: 10000 },
+  { name: 'Revenue', value: 4200 },
+  { name: 'Refunds', value: -800 },
+  { name: 'Investment', value: 2500 },
+  { name: 'Payroll', value: -3200 },
+  { name: 'Marketing', value: -1500 },
+  { name: 'Ending cash', value: 0 }
+];
+
+export const waterfallTotals: string[] = ['Starting cash', 'Ending cash'];

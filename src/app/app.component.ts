@@ -15,7 +15,9 @@ import {
   generateGraph,
   treemap,
   timelineFilterBarData,
-  fiscalYearReport
+  fiscalYearReport,
+  waterfall,
+  waterfallTotals
 } from './data';
 import { bubbleDemoData } from './custom-charts/bubble-chart-interactive/data';
 import { BubbleChartInteractiveServerDataModel } from './custom-charts/bubble-chart-interactive/models';
@@ -66,6 +68,8 @@ export class AppComponent implements OnInit {
   single: any[];
   multi: any[];
   fiscalYearReport: any[];
+  waterfall: any[] = waterfall;
+  waterfallTotals: string[] = waterfallTotals;
   dateData: any[];
   dateDataWithRange: any[];
   calendarData: any[];

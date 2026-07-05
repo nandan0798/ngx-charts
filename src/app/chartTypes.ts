@@ -293,6 +293,40 @@ const chartGroups = [
           yAxisLabel: 'Country',
           xAxisLabel: 'Normalized GDP Per Capita'
         }
+      },
+      {
+        name: 'Waterfall Chart',
+        selector: 'waterfall-chart',
+        inputFormat: 'waterfall',
+        options: [
+          'animations',
+          'colorScheme',
+          'showXAxis',
+          'showYAxis',
+          'gradient',
+          'barPadding',
+          'showLegend',
+          'legendTitle',
+          'legendPosition',
+          'showXAxisLabel',
+          'xAxisLabel',
+          'showYAxisLabel',
+          'yAxisLabel',
+          'showGridLines',
+          'roundDomains',
+          'roundEdges',
+          'tooltipDisabled',
+          'trimXAxisTicks',
+          'trimYAxisTicks',
+          'rotateXAxisTicks',
+          'maxXAxisTickLength',
+          'maxYAxisTickLength',
+          'wrapTicks'
+        ],
+        defaults: {
+          xAxisLabel: 'Line item',
+          yAxisLabel: 'Amount ($)'
+        }
       }
     ]
   },

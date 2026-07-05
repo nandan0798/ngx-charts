@@ -140,3 +140,9 @@ export * from './lib/utils/sort';
 export * from './lib/utils/throttle';
 export * from './lib/utils/color-utils';
 export * from './lib/utils/visibility-observer';
+
+export * from './lib/waterfall-chart/waterfall-chart.module';
+export * from './lib/waterfall-chart/waterfall-chart.component';
+export * from './lib/waterfall-chart/waterfall-series.component';
+export * from './lib/waterfall-chart/types/waterfall-bar-type.enum';
+export * from './lib/waterfall-chart/types/waterfall-bar.model';
